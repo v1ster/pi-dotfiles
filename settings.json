@@ -1,7 +1,7 @@
 {
-  "lastChangelogVersion": "1.5.0",
-  "defaultProvider": "antigravity",
-  "defaultModel": "gemini-3.8-flash",
+  "lastChangelogVersion": "1.7.0",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
   "defaultThinkingLevel": "medium",
   "enableSkillCommands": true,
   "theme": "dark/dark",
@@ -70,42 +70,16 @@
       ]
     },
     {
-      "source": "https://github.com/obra/superpowers.git",
-      "extensions": [
-        "-.pi/extensions/superpowers.ts"
-      ],
-      "skills": [
-        "-skills/brainstorming/SKILL.md",
-        "-skills/dispatching-parallel-agents/SKILL.md",
-        "-skills/executing-plans/SKILL.md",
-        "-skills/finishing-a-development-branch/SKILL.md",
-        "-skills/receiving-code-review/SKILL.md",
-        "-skills/requesting-code-review/SKILL.md",
-        "-skills/subagent-driven-development/SKILL.md",
-        "-skills/systematic-debugging/SKILL.md",
-        "-skills/test-driven-development/SKILL.md",
-        "-skills/using-git-worktrees/SKILL.md",
-        "-skills/using-superpowers/SKILL.md",
-        "-skills/verification-before-completion/SKILL.md",
-        "-skills/writing-skills/SKILL.md",
-        "-skills/diagnosing-superpowers/SKILL.md",
-        "+skills/writing-plans/SKILL.md"
-      ]
-    },
-    {
       "source": "git:github.com/DietrichGebert/ponytail",
       "extensions": [
         "+pi-extension/index.js"
+      ],
+      "skills": [
+        "-skills/ponytail-help/SKILL.md",
+        "-skills/ponytail-gain/SKILL.md"
       ]
     },
-    "npm:pi-context-view",
-    {
-      "source": "git:github.com/Rahularya01/pi-antigravity",
-      "extensions": [
-        "-src/features/generate-image.ts",
-        "+src/features/google-search.ts"
-      ]
-    }
+    "npm:pi-context-view"
   ],
   "skills": [
     "-skills/plans-first/SKILL.md"
@@ -121,7 +95,7 @@
   ],
   "tuiMode": "regular",
   "extensionChangelogVersions": {
-    "{\"source\":\"git:github.com/Rahularya01/pi-antigravity\",\"scope\":\"user\"}": "0.12.0",
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.8.3"
+    "{\"source\":\"git:github.com/Rahularya01/pi-antigravity\",\"scope\":\"user\"}": "0.16.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.0"
   }
 }
